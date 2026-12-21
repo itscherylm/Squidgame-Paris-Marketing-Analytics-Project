@@ -1,0 +1,13 @@
+publisher,category,metric,value,unit,definition_or_note,source_url
+Ubi Bene,Attendance,On-site spectators,24000,people,Publisher-reported estimate,https://ubi.fr/en/project/netflix-red-light-green-light-on-the-champs-elysees/
+Netflix,Attendance,On-site spectators,20000,people,Publisher-reported estimate,https://about.netflix.com/en/news/squid-game-season-2-top-10-worldwide-fan-activations-and-experiences-recap
+Publicis Consultants,Attendance,On-site spectators,10000,people,Publisher-reported estimate,https://www.publicis-consultants.fr/projet/netflix-squid-game/
+Ubi Bene,Video,Live broadcast views,4000000,views,Publisher-reported rounded figure; scope may differ,https://ubi.fr/en/project/netflix-red-light-green-light-on-the-champs-elysees/
+Netflix,Video,YouTube live and replay views,4300000,views,Live and replay combined,https://about.netflix.com/en/news/squid-game-season-2-top-10-worldwide-fan-activations-and-experiences-recap
+Publicis Consultants,Video,Inoxtag live and replay views,5000000,views,Live and replay combined,https://www.publicis-consultants.fr/projet/netflix-squid-game/
+Ubi Bene,Impressions,Total campaign impressions,128000000,impressions,Campaign-wide figure; may overlap with subcategories,https://ubi.fr/en/project/netflix-red-light-green-light-on-the-champs-elysees/
+Ubi Bene,Impressions,Media impressions,23500000,impressions,Media scope; do not add to campaign-wide impressions,https://ubi.fr/en/project/netflix-red-light-green-light-on-the-champs-elysees/
+Publicis Consultants,Impressions,Influencer post impressions,32000000,impressions,Influencer scope; may overlap with other metrics,https://www.publicis-consultants.fr/projet/netflix-squid-game/
+Ubi Bene,Participation,Registrations in 24 hours,49000,registrations,Registration metric,https://ubi.fr/en/project/netflix-red-light-green-light-on-the-champs-elysees/
+Netflix,Participation,Selected participants,909,people,Netflix reported figure,https://about.netflix.com/en/news/squid-game-season-2-top-10-worldwide-fan-activations-and-experiences-recap
+Netflix,Participation,Applicants,50000,people,Reported as more than 50000; CSV value is a lower-bound threshold,https://about.netflix.com/en/news/squid-game-season-2-top-10-worldwide-fan-activations-and-experiences-recap
